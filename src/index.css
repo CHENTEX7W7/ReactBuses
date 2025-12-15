@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #222;
+  background-color: #f8f8f8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f8f8f8;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border-radius: 999px;
+  border: none;
+  padding: 0.6em 1.4em;
+  background: #c41230;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+section {
+  width: 100%;
+}
